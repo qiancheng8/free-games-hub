@@ -518,5 +518,15 @@
     "startDate": "2026-12-18T16:00:00.000Z",
     "slug": "plateup-a99631",
     "url": "https://store.epicgames.com/p/plateup-a99631"
+  },
+  {
+    "id": "72467132b3e742c79481a79eaf6c9acc",
+    "title": "1000xRESIST",
+    "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+    "originalPrice": "0",
+    "endDate": "2026-12-20T16:00:00.000Z",
+    "startDate": "2026-12-19T16:00:00.000Z",
+    "slug": "1000xresist-fd0537",
+    "url": "https://store.epicgames.com/p/1000xresist-fd0537"
   }
 ]
