@@ -528,5 +528,15 @@
     "startDate": "2026-12-19T16:00:00.000Z",
     "slug": "1000xresist-fd0537",
     "url": "https://store.epicgames.com/p/1000xresist-fd0537"
+  },
+  {
+    "id": "81a75596086e4f83892d91474be74590",
+    "title": "Graveyard Keeper",
+    "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+    "originalPrice": "0",
+    "endDate": "2026-12-21T16:00:00.000Z",
+    "startDate": "2026-12-20T16:00:00.000Z",
+    "slug": "graveyard-keeper-fa5116",
+    "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116"
   }
 ]
