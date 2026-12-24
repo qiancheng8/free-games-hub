@@ -11,7 +11,7 @@
     "url": "https://store.epicgames.com/p/[]",
     "isCurrent": false,
     "seller": "Epic Dev Test Account",
-    "fetchedAt": "2026-12-23T22:55:42.578Z"
+    "fetchedAt": "2026-12-24T06:02:51.256Z"
   },
   {
     "id": "86cc1add6fcb4338a3507126ecb8c12b",
@@ -25,6 +25,6 @@
     "url": "https://store.epicgames.com/p/fortune-seller-218103",
     "isCurrent": true,
     "seller": "Epic Dev Test Account",
-    "fetchedAt": "2026-12-23T22:55:42.578Z"
+    "fetchedAt": "2026-12-24T06:02:51.257Z"
   }
 ]
