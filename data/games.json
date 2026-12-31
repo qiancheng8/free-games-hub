@@ -11,7 +11,7 @@
     "url": "https://store.epicgames.com/p/[]",
     "isCurrent": false,
     "seller": "Epic Dev Test Account",
-    "fetchedAt": "2026-12-30T19:30:46.003Z"
+    "fetchedAt": "2026-12-31T06:20:23.062Z"
   },
   {
     "id": "59e442a7230d4f5ea04d51c79d4eda1e",
@@ -25,6 +25,6 @@
     "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
     "isCurrent": true,
     "seller": "Epic Dev Test Account",
-    "fetchedAt": "2026-12-30T19:30:46.003Z"
+    "fetchedAt": "2026-12-31T06:20:23.062Z"
   }
 ]
